@@ -1,0 +1,79 @@
+/* importing cool font */
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+/* Global styles */
+* {
+    background: #0B2027;
+    color: #fff;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 16px;
+}
+
+body {
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    display: flex;
+    min-height: 100vh;
+    text-align: center;
+}
+
+h1 {
+    font-size: 3em;
+    display: block;
+    /* padding-bottom: 10px; */
+}
+
+p {
+    font-size: 1.5em;
+    display: block;
+}
+
+button, #submit {
+    background-color: #40798C;
+    /* background-color: #73AD21; */
+    border-radius: 5px;
+    color: #fff;
+    padding: 5px;
+    margin: 10px auto;
+}
+
+button:hover, #submit:hover {
+    background-color: #0E4749;
+    box-shadow: 0px 0px 2px 2px #0E4749;
+}
+
+#timer {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100px;
+    padding: 20px;
+    border: 3px solid #73AD21;
+}
+
+[id^=answer] {
+    display: block;
+    width: 400px;
+    height: auto;
+    margin: 10px auto;
+}
+
+#feedback {
+    display: block;
+    width: 400px;
+    height: auto;
+    margin: 10px auto;
+}
+
+input {
+    background-color: antiquewhite;
+    color:#0B2027;
+    margin-right: 5px;
+}
+
+#gethighscores {
+    position: fixed;
+    top: 0;
+    left: 0;
+}

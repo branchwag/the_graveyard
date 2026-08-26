@@ -1,0 +1,23 @@
+# Rust
+sentinel/target/
+Cargo.lock.bak
+
+# Python
+seed/__pycache__/
+seed/*.pyc
+seed/.venv/
+seed/venv/
+
+# Env / secrets
+.env
+*.token
+
+# Agent output
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+script.txt
+

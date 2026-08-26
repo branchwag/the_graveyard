@@ -1,0 +1,11 @@
+- id: io.datahub.mlsentinel.silentBreakageRisk
+  type: string
+  cardinality: SINGLE
+  display_name: Silent Breakage Risk
+  description: >
+    Machine-readable summary written by Blast Radius Sentinel when a schema change
+    upstream is found to affect this model or deployment. Format:
+    BREAKING|source=<dataset urn>|field=<field>|change=<DROPPED|RENAMED|TYPE_CHANGED>|
+    detected=<ISO8601 timestamp>|feature=<mlFeature urn>
+  entity_types:
+    - mlModel

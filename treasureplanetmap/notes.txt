@@ -1,0 +1,5 @@
+TODO:
+
+- fix the zooming 
+- refactor code structure
+- make asteroid belt
